@@ -1,0 +1,17 @@
+{
+    "_hash": "f972d32c19f00ba6e37b376ddf73a3afcbca068419e5a8be48af4eb4740a6221",
+    "patches": {
+        "drupal/calendar_view": [
+            {
+                "package": "drupal/calendar_view",
+                "description": "Fix PHP 8.4 deprecation (https://dgo.to/3547610)",
+                "url": "patches/drupal/calendar_view/46.patch",
+                "sha256": "98b571ec8985d531ccbe77022e97ec63c53561319de771d440a95a4eaa255b31",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ]
+    }
+}
