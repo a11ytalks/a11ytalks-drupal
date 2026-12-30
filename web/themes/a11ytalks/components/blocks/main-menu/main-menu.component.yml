@@ -8,6 +8,6 @@ props:
   type: object
   properties:
     items:
-      type: array
+      type: object
       title: Items
       description: Main menu items.

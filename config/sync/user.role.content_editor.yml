@@ -13,7 +13,6 @@ dependencies:
     - path
     - system
     - taxonomy
-    - toolbar
 _core:
   default_config_hash: NtMgnXp0miNtJhag07NSjwdCm4zpJwhlDFs1HgyL4wI
 id: content_editor
@@ -25,7 +24,6 @@ permissions:
   - 'access content overview'
   - 'access contextual links'
   - 'access files overview'
-  - 'access toolbar'
   - 'administer url aliases'
   - 'create page content'
   - 'create terms in tags'

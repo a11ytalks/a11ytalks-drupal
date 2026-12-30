@@ -1,0 +1,51 @@
+diff --git a/.gitlab-ci.yml b/.gitlab-ci.yml
+index 98646889fccfb1d93b5bcde0e4933a6b9f829609..5eda14c923c6c3daed009796577d6a1557a67e2a 100644
+--- a/.gitlab-ci.yml
++++ b/.gitlab-ci.yml
+@@ -48,8 +48,11 @@ include:
+ #
+ # Docs at https://git.drupalcode.org/project/gitlab_templates/-/blob/1.0.x/includes/include.drupalci.variables.yml
+ ################
+-# variables:
+-#   SKIP_ESLINT: '1'
++variables:
++  # Also test on the previous minor release of core: the asset resolver takes
++  # the $with_dependencies argument core added in 11.5, and must keep working
++  # on the releases before it.
++  OPT_IN_TEST_PREVIOUS_MINOR: 1
+ 
+ 
+ ###################################################################################
+diff --git a/src/Asset/UnoptimizedAssetResolver.php b/src/Asset/UnoptimizedAssetResolver.php
+index 86a84f6b7de873156cba155059f54dee7b3034b0..31f188fef319b0f7a33be060507a66378d18da7c 100644
+--- a/src/Asset/UnoptimizedAssetResolver.php
++++ b/src/Asset/UnoptimizedAssetResolver.php
+@@ -46,22 +46,24 @@ class UnoptimizedAssetResolver implements AssetResolverInterface {
+   /**
+    * {@inheritdoc}
+    */
+-  public function getCssAssets(AttachedAssetsInterface $assets, $optimize, ?LanguageInterface $language = NULL) {
++  public function getCssAssets(AttachedAssetsInterface $assets, $optimize, ?LanguageInterface $language = NULL, bool $with_dependencies = TRUE) {
+     return $this->resolver->getCssAssets(
+       $assets,
+       $this->skipOptimization ? FALSE : $optimize,
+-      $language
++      $language,
++      $with_dependencies
+     );
+   }
+ 
+   /**
+    * {@inheritdoc}
+    */
+-  public function getJsAssets(AttachedAssetsInterface $assets, $optimize, ?LanguageInterface $language = NULL) {
++  public function getJsAssets(AttachedAssetsInterface $assets, $optimize, ?LanguageInterface $language = NULL, bool $with_dependencies = TRUE) {
+     return $this->resolver->getJsAssets(
+       $assets,
+       $this->skipOptimization ? FALSE : $optimize,
+-      $language
++      $language,
++      $with_dependencies
+     );
+   }
+ 

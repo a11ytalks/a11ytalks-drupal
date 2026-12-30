@@ -1,5 +1,5 @@
 {
-    "_hash": "f972d32c19f00ba6e37b376ddf73a3afcbca068419e5a8be48af4eb4740a6221",
+    "_hash": "fb02c09d0ed91305f054e391512302027f4d70bf2ca8c8e40421768f4fb55a7b",
     "patches": {
         "drupal/calendar_view": [
             {
@@ -7,6 +7,18 @@
                 "description": "Fix PHP 8.4 deprecation (https://dgo.to/3547610)",
                 "url": "patches/drupal/calendar_view/46.patch",
                 "sha256": "98b571ec8985d531ccbe77022e97ec63c53561319de771d440a95a4eaa255b31",
+                "depth": 1,
+                "extra": {
+                    "provenance": "root"
+                }
+            }
+        ],
+        "drupal/storybook": [
+            {
+                "package": "drupal/storybook",
+                "description": "getCssAssets",
+                "url": "patches/drupal/storybook/30.patch",
+                "sha256": "404d2dcb2f81410bdd2ac2a9f9991dda2d07289ce61126d656442180a0c6c094",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"

@@ -14,9 +14,9 @@ smtp_fromname: A11yTalks
 smtp_client_hostname: ''
 smtp_client_helo: ''
 smtp_allowhtml: true
-smtp_test_address: markie@teampoop.com
 smtp_reroute_address: ''
-smtp_debugging: false
 smtp_debug_level: 1
 prev_mail_system: php_mail
 smtp_keepalive: false
+smtp_test_address: markie@teampoop.com
+smtp_debugging: false

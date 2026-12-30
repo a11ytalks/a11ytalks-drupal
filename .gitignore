@@ -38,3 +38,4 @@ node_modules
 /.well-known/
 
 *.mysql
+/.yarn/install-state.gz

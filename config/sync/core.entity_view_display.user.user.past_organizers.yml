@@ -39,6 +39,7 @@ content:
     weight: 0
     region: content
 hidden:
+  created: true
   field_body: true
   field_callouts: true
   field_full_name: true

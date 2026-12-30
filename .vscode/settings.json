@@ -1,5 +1,5 @@
 {
-    "intelephense.environment.phpVersion": "8.3",
+    "intelephense.environment.phpVersion": "8.4",
     "git.ignoreLimitWarning": true,
-    "php.version": "8.3"
+    "php.version": "8.4"
 }
